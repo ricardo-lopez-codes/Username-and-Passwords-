@@ -54,7 +54,7 @@ export default function App() {
         <header className="flex flex-wrap items-center justify-between gap-4 border-b border-white/[0.08] pb-5">
           <div className="font-mono text-xs font-semibold uppercase tracking-wider text-zinc-200">
             DEV &amp; AI STUDIO <span className="text-zinc-600">//</span>{' '}
-            <span className="text-[#D4FF00]">1ST YEAR</span>
+            <span className="text-[#D4FF00]">ACCESS VAULT</span>
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
@@ -95,7 +95,7 @@ export default function App() {
           <section className="space-y-6">
             <div>
               <h1 className="font-display text-3xl font-bold text-white sm:text-4xl lg:text-5xl">
-                First-Year Dev &amp; Design Starter Vault
+                Dev &amp; Design Starter Vault
               </h1>
               <p className="mt-3 max-w-2xl text-base leading-relaxed text-zinc-400">
                 Shared paid course credentials and free official AI certifications curated to
@@ -168,7 +168,7 @@ export default function App() {
 
         {/* Clean Studio Footer */}
         <footer className="border-t border-white/[0.08] pt-6 pb-4 text-center font-mono text-xs text-zinc-500">
-          Curated for 1st-Year Juniors &bull; Keep credentials private.
+          Curated Builders Vault &bull; Keep credentials private.
         </footer>
       </div>
     </div>
