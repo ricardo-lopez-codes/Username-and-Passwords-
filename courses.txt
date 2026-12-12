@@ -1,0 +1,32 @@
+=== SHARED PAID COURSES ===
+
+[Course Bundle 1]
+Title: Electronics, Python & Game Development
+Platform: PickMyCareer
+Login URL: https://pickmycareer.edmingle.com//login
+Email: ricardolopez3406@gmail.com
+Password: 9025326821
+Notes: Do not change the password or profile settings.
+
+[Course Bundle 2]
+Title: Graphic Design
+Platform: Udemy
+Login URL: https://www.udemy.com/
+Auth Type: Phone Number + OTP
+Instructions: Choose phone number login on Udemy and message me for the OTP code.
+
+=== FREE RECOMMENDED AI COURSES (BEGINNER FRIENDLY) ===
+
+[Free Track 1]
+Title: Claude Academy Courses
+Provider: Anthropic
+URL: https://academy.claude.com/courses
+Cost: Free (includes free completion badges upon passing quizzes)
+Highlights: Claude 101, Claude Code 101, Introduction to Claude Cowork, and MCP fundamentals.
+
+[Free Track 2]
+Title: AI Foundations
+Provider: OpenAI Academy
+URL: https://academy.openai.com/home/courses/ai-foundations-juzjs
+Cost: Free
+Highlights: Beginner-friendly introduction to generative AI concepts, prompting, and practical workflows.
